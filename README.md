@@ -6,6 +6,8 @@ Every script here looks before it touches anything. It tells you what it found i
 
 The problems are organised by difficulty. **Level 1** is the everyday set: the things that stop a server in the first month of the job. Level 2 and level 3 are on the way.
 
+**Linux Command Lab** on YouTube: https://www.youtube.com/@linuxcommandlab
+
 ## Level 1
 
 | Level | Problem | What you see | The script | What it does |
@@ -49,7 +51,7 @@ No installation, no dependencies beyond the normal Linux tools. Every script say
 ## What these scripts do not do
 
 - They do not fix things for you. That is on purpose: on a server you did not build, an automatic fix is a risk, not help.
-- They are not a replacement for the manual. `man <command>` is still the truth.
+- They are not a replacement for the manual. `man ` is still the truth.
 - They are written for mainstream Linux (Debian, Ubuntu, RHEL, Rocky, Fedora, Arch). On very old or very small systems some checks are skipped and the output says which.
 
 ## Adding a problem
